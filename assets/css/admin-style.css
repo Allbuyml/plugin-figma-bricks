@@ -1,0 +1,41 @@
+.ftb-wrap {
+    max-width: 800px;
+}
+
+.ftb-settings-card, .ftb-importer-card {
+    background: #fff;
+    padding: 20px 30px;
+    margin-top: 20px;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+    border-radius: 4px;
+}
+
+.ftb-form-group {
+    margin-bottom: 20px;
+}
+
+.ftb-form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.ftb-form-group input[type="text"],
+.ftb-form-group select {
+    width: 100%;
+    max-width: 400px;
+    padding: 6px 10px;
+}
+
+.ftb-status {
+    margin-top: 20px;
+    padding: 10px;
+    background: #f0f0f1;
+    border-left: 4px solid #2271b1;
+}
+
+.ftb-status p {
+    margin: 0;
+    font-size: 14px;
+}
